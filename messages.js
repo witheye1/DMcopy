@@ -187,7 +187,7 @@ https://www.printemps.com/fr/fr/evenements-printemps
 📍 프렝탕 오스만 옥상
 Printemps Haussmann, Printemps Femme, terrasse du 7e Ciel, étage 7.
 프렝탕 오스만 여성관(Printemps Femme) 7층 옥상 테라스 ‘7e Ciel’
-프렝탕 내에서도 꼭 여성관으로 가셔야해요! 
+프렝탕 내에서도 꼭 여성관으로 가셔야해요! `
   },
   
   {
