@@ -873,5 +873,24 @@ https://maps.app.goo.gl/8L4fe5pQfsmELNyL6
 📍Septime La Cave
 📍Le Baron Rouge
 📍L'Avant Comptoir du Marché`
+  },
+  {
+    title: "파리 필수 앱 3가지 (투어라이브 협업)",
+    text: `📱 파리 1년 살면서 알게 된 필수 앱 3가지, 가입·이용 방법 정리해 드려요!
+
+1️⃣ Bonjour RATP (파리 교통)
+파리 교통권 모바일 가입 방법, 오류 해결 등 꿀팁 모음
+https://blog.naver.com/witheye1/224197768895
+
+2️⃣ 투굿투고
+가입 방법, 실제 사용 후기
+https://blog.naver.com/witheye1/224075389270
+
+3️⃣ 투어라이브 무료 파리 여행지도
+크리스마스 마켓, 화장실, 시위 예정 스팟까지 지도로 확인해 보세요
+https://www.tourlive.co.kr/event/travelmap?utm_source=instagram&utm_medium=influencer&utm_campaign=paris_travelmap&utm_content=eye1___
+※ 투어라이브 유료광고 포함
+
+즐거운 파리 여행 되세요! ✨`
   }
 ];
