@@ -892,5 +892,22 @@ https://www.tourlive.co.kr/event/travelmap?utm_source=instagram&utm_medium=influ
 ※ 투어라이브 유료광고 포함
 
 즐거운 파리 여행 되세요! ✨`
+  },
+  {
+    title: "파리 크리스마스 마켓 지도 + 투어라이브",
+    text: `🎄 파리 크리스마스 마켓 지도 보내드려요!
+
+🗺️ 제가 정리한 파리 크리스마스 마켓 구글 지도
+https://www.google.com/maps/d/viewer?mid=1IZEobrYc7MJ8-kZoerIYR47mYSWG7oc
+
+📅 마켓별 일정은 파리 시청 공식 페이지에서 확인하세요
+https://www.paris.fr/evenements/marches-de-noel-2026-le-calendrier-complet-126813
+
+📱 투어라이브 무료 파리 여행지도
+크리스마스 마켓 위치, 화장실, 시위 예정 스팟까지 한 번에 확인할 수 있어요
+https://www.tourlive.co.kr/event/travelmap?utm_source=instagram&utm_medium=influencer&utm_campaign=paris_travelmap&utm_content=eye1___
+
+즐거운 파리 여행 되세요! ✨
+👉 @eye1___ 팔로우하고 더 많은 파리 여행 정보 받아가세요! ✨`
   }
 ];
