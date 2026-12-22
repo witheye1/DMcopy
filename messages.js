@@ -909,5 +909,31 @@ https://www.tourlive.co.kr/event/travelmap?utm_source=instagram&utm_medium=influ
 
 즐거운 파리 여행 되세요! ✨
 👉 @eye1___ 팔로우하고 더 많은 파리 여행 정보 받아가세요! ✨`
+  },
+  {
+    title: "파리 갈레트 데 루아 맛집 TOP 10",
+    text: `👑 파리 갈레트 데 루아 맛집 지도 보내드려요!
+
+🥐 갈레트 데 루아(Galette des Rois)란?
+'왕들의 파이'라는 뜻으로, 동방박사가 아기 예수를 찾아온 1월 6일 주현절을 기념해 먹는 프랑스 새해 디저트예요.
+바삭한 파이 속에 아몬드 필링(프랑지판)이 들어 있고, 안에 숨은 작은 도자기 인형 '페브'를 찾은 사람이 그날의 왕이 돼요.
+12월 말부터 1월 한 달 동안만 빵집에서 팔아요!
+
+🗺️ 2027 그랑 파리 최고의 갈레트 대회 수상 맛집 TOP 10
+https://maps.app.goo.gl/ujH1g8n8RNXqduXi9
+
+🥇 1위 Alexine (10구)
+🥈 2위 Le Moulin de la Croix Nivert (15구)
+🥉 3위 Maison Fred (뱅센)
+4위 Carton Paris (10구)
+5위 Boulangerie Moderne Rabineau (5구)
+6위 Aux Délices de Glacière (13구)
+7위 Maison Bergeron (2구)
+8위 Paincé by Elio & Franck (뇌이쉬르센)
+9위 Héritage Boulangerie (13구)
+10위 Boulangerie Octave (14구)
+
+즐거운 파리 여행 되세요! ✨
+👉 @eye1___ 팔로우하고 더 많은 파리 여행 정보 받아가세요! ✨`
   }
 ];
