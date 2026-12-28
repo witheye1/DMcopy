@@ -155,9 +155,17 @@
       affiliate: AFFILIATE_DOMAINS.some(d => m.text.includes(d))
     })).reverse();
 
+    // 제휴 문구는 DM 첫 줄(제목) 바로 뒤에 들어가요
+    function splitTitle(t) {
+      const i = t.indexOf('\n');
+      if (i < 0) return [t, ''];
+      return [t.slice(0, i).trimEnd(), t.slice(i + 1).replace(/^\s*\n/, '')];
+    }
     function copyText(c) {
       const t = c.text.trim();
-      return c.affiliate ? AFFILIATE_NOTE + '\n\n' + t : t;
+      if (!c.affiliate || t.includes(AFFILIATE_NOTE)) return t;
+      const [first, rest] = splitTitle(t);
+      return rest ? first + '\n\n' + AFFILIATE_NOTE + '\n\n' + rest : first + '\n\n' + AFFILIATE_NOTE;
     }
 
     function showToast(msg, warn) {
@@ -263,14 +271,19 @@
 
       const prev = document.createElement('div');
       prev.className = 'preview';
-      if (c.affiliate) {
+      const full = c.text.trim();
+      if (c.affiliate && !full.includes(AFFILIATE_NOTE)) {
+        const [first, rest] = splitTitle(full);
+        prev.appendChild(document.createTextNode(first));
         const n = document.createElement('div');
         n.className = 'aff-note';
-        n.style.marginBottom = '12px';
+        n.style.margin = '12px 0';
         n.textContent = AFFILIATE_NOTE;
         prev.appendChild(n);
+        if (rest) prev.appendChild(document.createTextNode(rest));
+      } else {
+        prev.appendChild(document.createTextNode(full));
       }
-      prev.appendChild(document.createTextNode(c.text.trim()));
       card.append(head, prev);
       return card;
     }
