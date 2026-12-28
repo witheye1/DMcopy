@@ -149,10 +149,11 @@
     let lastCopied = null;
     let toastTimer;
 
+    // 최신 카드(파일 맨 아래)가 화면 맨 위에 오도록 역순 표시
     const cards = MESSAGES.map((m, i) => ({
       ...m, idx: i,
       affiliate: AFFILIATE_DOMAINS.some(d => m.text.includes(d))
-    }));
+    })).reverse();
 
     function copyText(c) {
       const t = c.text.trim();
